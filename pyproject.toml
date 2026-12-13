@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-feedmcp"
-version = "0.1.0"
-description = "LangChain & LangGraph tools for FeedMCP: public social media, creator marketing, ad library, and search trend data across 21 global and Chinese platforms (193 endpoints)."
+version = "0.1.1"
+description = "LangChain & LangGraph tools for FeedMCP: live public social media & 4 ad libraries across 21 global and Chinese platforms (YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Xiaohongshu, Douyin, WeChat — 193 endpoints)."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10,<4.0"
@@ -16,8 +16,13 @@ keywords = [
   "tools",
   "toolkit",
   "ai-agents",
+  "mcp",
+  "oauth",
   "feedmcp",
   "social-media-api",
+  "social-listening",
+  "ad-library",
+  "meta-ad-library",
   "xiaohongshu",
   "rednote",
   "douyin",
@@ -27,8 +32,10 @@ keywords = [
   "zhihu",
   "tiktok",
   "youtube",
+  "instagram",
   "twitter",
   "reddit",
+  "linkedin",
 ]
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -48,6 +55,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://feedmcp.com/?utm_source=langchain"
 Documentation = "https://feedmcp.com/docs/?utm_source=langchain"
+"中文文档 (ZH)" = "https://feedmcp.com/zh/docs/?utm_source=langchain"
 Repository = "https://github.com/FeedMCP/langchain-feedmcp"
 Issues = "https://github.com/FeedMCP/langchain-feedmcp/issues"
 
