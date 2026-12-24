@@ -20,4 +20,4 @@ __all__ = [
     "endpoint_to_path",
 ]
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"

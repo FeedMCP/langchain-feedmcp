@@ -65,7 +65,7 @@ class FeedMCPClient:
     ) -> dict[str, str]:
         headers: dict[str, str] = {
             "Accept": "application/json",
-            "User-Agent": "langchain-feedmcp/0.1.1",
+            "User-Agent": "langchain-feedmcp/0.1.2",
         }
         if self.api_key:
             token = self.api_key if self.api_key.startswith("Bearer ") else f"Bearer {self.api_key}"
