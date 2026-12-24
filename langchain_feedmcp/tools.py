@@ -57,7 +57,7 @@ class _AccountInput(BaseModel):
 
 
 class FeedMCPFindTool(BaseTool):
-    """Search FeedMCP's 193 endpoints across 21 social platforms (free, no key)."""
+    """Search FeedMCP's 194 endpoints across 21 social platforms (free, no key)."""
 
     model_config = ConfigDict(arbitrary_types_allowed=True)
 
@@ -98,7 +98,7 @@ class FeedMCPDescribeTool(BaseTool):
 
 
 class FeedMCPCallTool(BaseTool):
-    """Execute one FeedMCP endpoint call (pay per call from $0.0003; failed calls free)."""
+    """Execute one FeedMCP endpoint call (pay per call from $0.003; failed calls free)."""
 
     model_config = ConfigDict(arbitrary_types_allowed=True)
 
@@ -106,7 +106,7 @@ class FeedMCPCallTool(BaseTool):
     description: str = (
         "Fetch one page of normalized public social media, creator, ad library, or trend JSON data "
         "from a FeedMCP endpoint (e.g. 'xiaohongshu.notes.search', 'douyin.videos.comments.list', "
-        "'wechat_mp.accounts.articles.list'). Pay per call from $0.0003; failed calls are free."
+        "'wechat_mp.accounts.articles.list'). Pay per call from $0.003; failed calls are free."
     )
     args_schema: Type[BaseModel] = _CallInput
     client: FeedMCPClient = Field(default_factory=FeedMCPClient)

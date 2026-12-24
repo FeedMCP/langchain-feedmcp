@@ -181,7 +181,7 @@ class FeedMCPClient:
         idempotency_key: str | None = None,
         view: str | None = None,
     ) -> dict[str, Any]:
-        """Call a FeedMCP data endpoint (pay per call from $0.0003; failed calls free)."""
+        """Call a FeedMCP data endpoint (pay per call from $0.003; failed calls free)."""
         query = dict(params or {})
         if view:
             query["view"] = view

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "langchain-feedmcp"
 version = "0.1.1"
-description = "LangChain & LangGraph tools for FeedMCP: live public social media & 4 ad libraries across 21 global and Chinese platforms (YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Xiaohongshu, Douyin, WeChat — 193 endpoints)."
+description = "LangChain & LangGraph tools for FeedMCP: live public social media & 4 ad libraries across 21 global and Chinese platforms (YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Xiaohongshu, Douyin, WeChat — 194 endpoints)."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10,<4.0"
